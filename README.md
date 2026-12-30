@@ -95,9 +95,5 @@ Simply connect your GitHub repository and add environment variables in the dashb
 
 ## 👨‍💻 Author
 
-Ayush Kumar  
-Final-Year B.Tech Computer Science Student  
-MERN Stack & Next.js Developer
-2026
-
+Ayush Kumar  / Developer
 
